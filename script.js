@@ -57,7 +57,7 @@ const CONFIG = {
    * Instagram profile URL.
    * Example: 'https://www.instagram.com/tajalunutha'
    */
-  instagramUrl: '#',
+  instagramUrl: 'https://instagram.com/latifa.el.azhar',
 };
 
 
@@ -1140,8 +1140,12 @@ function initNavigation() {
     footerWhatsapp.href = `https://wa.me/${CONFIG.whatsappNumber}`;
   }
 
-  const instagramLinks = document.querySelectorAll('.footer__social-link:first-child');
-  instagramLinks.forEach(el => { if (CONFIG.instagramUrl) el.href = CONFIG.instagramUrl; });
+  const instagramLinks = document.querySelectorAll('.footer__social-link.footer__instagram-link, #footerInstagram, .footer__social-link:first-child');
+  instagramLinks.forEach(el => {
+    if (CONFIG.instagramUrl && CONFIG.instagramUrl !== '#') {
+      el.href = CONFIG.instagramUrl;
+    }
+  });
 
   // Apply logo if configured
   if (CONFIG.logoPath) {
