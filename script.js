@@ -39,15 +39,9 @@ const CONFIG = {
 
   /**
    * Form submission endpoint.
-   * Point this to your Google Apps Script web app URL, or any
-   * server endpoint that accepts a POST with JSON body.
-   *
-   * Example (Google Apps Script):
-   * 'https://script.google.com/macros/s/YOUR_SCRIPT_ID/exec'
-   *
-   * Leave empty ('') to run in client/direct mode (immediate access).
+   * Google Apps Script Web App URL to append leads to Google Sheets.
    */
-  formEndpoint: '',
+  formEndpoint: 'https://script.google.com/macros/s/AKfycbzWTszI5AsROVt5q1DRHKXvFXIDfcuum3o0bqXwqeKgtCJFDTwjv03T6xn6_tMMVYKrdQ/exec',
 
   /** Default language: 'fr' | 'ar' | 'en' */
   defaultLang: 'fr',
@@ -1330,19 +1324,13 @@ async function submitForm(data) {
   // ---- REMOTE ENDPOINT SUBMISSION (if configured) ----
   if (CONFIG.formEndpoint) {
     try {
-      const response = await fetch(CONFIG.formEndpoint, {
+      // Use text/plain or no-cors redirect to prevent CORS preflight blocks from Google Apps Script
+      await fetch(CONFIG.formEndpoint, {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
         body: JSON.stringify(data),
       });
-
-      if (response.ok) {
-        const result = await response.json();
-        return {
-          success: true,
-          ebookUrl: result.ebookUrl || defaultEbookUrl,
-        };
-      }
     } catch (err) {
       console.warn('[Taj Al-Unutha] Remote endpoint submission warning:', err);
     }
