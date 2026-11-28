@@ -113,17 +113,38 @@
     <div class="hero__container">
 
       <!-- Text side -->
-      <div class="hero__text animate-fade-up"> <span class="hero__eyebrow" data-i18n="hero.eyebrow">E-book
-          gratuit</span>
+      <div class="hero__text animate-fade-up">
+        <div class="hero__badges-row">
+          <span class="hero__eyebrow" data-i18n="hero.eyebrow">E-book gratuit</span>
+          <div class="hero__social-proof">
+            <span class="hero__stars" aria-label="5 étoiles">★★★★★</span>
+            <span class="hero__social-proof-text" data-i18n="hero.socialProof">+250 femmes accompagnées</span>
+          </div>
+        </div>
+
         <h1 class="hero__title" data-i18n="hero.title">
           Et si tu prenais enfin<br />le temps de revenir à toi&nbsp;?
         </h1>
         <p class="hero__subtitle" data-i18n="hero.subtitle">
           Découvre les clés pour mieux te connaître, comprendre tes émotions et révéler ton potentiel.
         </p>
-        <a href="#form" class="btn btn--primary hero__cta" data-i18n="hero.cta">
-          Je découvre mon E-book gratuit
-        </a>
+        
+        <div class="hero__cta-group">
+          <a href="#form" class="btn btn--primary hero__cta" data-i18n="hero.cta">
+            Je découvre mon E-book gratuit
+          </a>
+          <div class="hero__cta-reassurance">
+            <span class="hero__cta-reassurance-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+              <span data-i18n="hero.reassurance.free">Téléchargement 100% gratuit</span>
+            </span>
+            <span class="hero__cta-reassurance-sep">·</span>
+            <span class="hero__cta-reassurance-item">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg>
+              <span data-i18n="hero.reassurance.instant">Accès immédiat</span>
+            </span>
+          </div>
+        </div>
 
         <!-- ── Social media contact group ── -->
         <div class="hero__social animate-fade-up animate-delay-3">
@@ -186,10 +207,19 @@
 
       </div><!-- /.hero__text -->
 
-      <!-- Profile photo — centre column -->
+      <!-- Profile photo with floating E-book badge -->
       <div class="hero__profile animate-fade-up animate-delay-2">
-        <img src="Asset/latifa-profile.webp" alt="Latifa — Taj Al-Unutha" class="hero__profile-img" loading="eager"
-          decoding="async" width="420" height="420" />
+        <div class="hero__profile-frame">
+          <img src="Asset/latifa-profile.webp" alt="Latifa — Taj Al-Unutha" class="hero__profile-img" loading="eager"
+            decoding="async" width="420" height="420" />
+          <a href="#form" class="hero__floating-badge" aria-label="Accéder au guide gratuit">
+            <img src="Asset/ebook-cover.webp" alt="Couverture E-book" class="hero__floating-cover" width="46" height="65" />
+            <div class="hero__floating-text">
+              <span class="hero__floating-tag" data-i18n="hero.floatingTag">Offre spéciale</span>
+              <span class="hero__floating-title" data-i18n="hero.floatingTitle">Guide PDF Offert</span>
+            </div>
+          </a>
+        </div>
       </div>
 
     </div>
@@ -932,13 +962,123 @@
 
 
   <!-- ============================================================
+       SECTION PREVIEW — CE QUE TU VAS DÉCOUVRIR DANS L'E-BOOK
+  ============================================================ -->
+  <section class="ebook-preview-section" id="decouvrir" aria-label="Aperçu du contenu de l'E-book">
+    <div class="ebook-preview__container">
+
+      <div class="section-header animate-fade-up">
+        <span class="section-eyebrow" data-i18n="preview.eyebrow">Au cœur du guide</span>
+        <h2 class="section-title" data-i18n="preview.title">Ce que tu vas découvrir dans ton E-book gratuit</h2>
+        <p class="section-subtitle" data-i18n="preview.subtitle">
+          Un condensé d'outils concrets et de bienveillance pour transformer tes émotions en force et apaiser ton esprit.
+        </p>
+      </div>
+
+      <div class="ebook-preview__grid">
+
+        <!-- Visual 3D Book Presentation -->
+        <div class="ebook-preview__visual animate-fade-right">
+          <div class="ebook-preview__cover-wrap">
+            <img src="Asset/ebook-cover.webp" alt="E-book Reprogrammer son esprit — Latifa El Azhar" class="ebook-preview__cover-img" loading="lazy" width="280" height="395" />
+            <div class="ebook-preview__tag">
+              <span class="ebook-preview__tag-dot" aria-hidden="true"></span>
+              <span data-i18n="preview.tag">Format PDF Téléchargeable</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Concrete Value Benefits Cards -->
+        <div class="ebook-preview__content animate-fade-left">
+          <div class="preview-benefits">
+
+            <div class="preview-card">
+              <div class="preview-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+              </div>
+              <div class="preview-card__body">
+                <h3 class="preview-card__title" data-i18n="preview.b1.title">Comprendre les signaux cachés de ton corps</h3>
+                <p class="preview-card__text" data-i18n="preview.b1.text">
+                  Apprends à identifier les tensions physiques comme des messagères de tes émotions non exprimées et libère-les en douceur.
+                </p>
+              </div>
+            </div>
+
+            <div class="preview-card">
+              <div class="preview-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+              </div>
+              <div class="preview-card__body">
+                <h3 class="preview-card__title" data-i18n="preview.b2.title">La méthode anti-stress en 5 minutes</h3>
+                <p class="preview-card__text" data-i18n="preview.b2.text">
+                  Des exercices de respiration consciente et d'ancrage pour calmer instantanément la surcharge mentale et l'anxiété.
+                </p>
+              </div>
+            </div>
+
+            <div class="preview-card">
+              <div class="preview-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+              </div>
+              <div class="preview-card__body">
+                <h3 class="preview-card__title" data-i18n="preview.b3.title">Reconnecter à ta féminité et à ta confiance</h3>
+                <p class="preview-card__text" data-i18n="preview.b3.text">
+                  Ose poser tes limites sans culpabilité, cultive ta sécurité intérieure et incarne pleinement la femme libre que tu es.
+                </p>
+              </div>
+            </div>
+
+            <div class="preview-card">
+              <div class="preview-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                  <polyline points="22 4 12 14.01 9 11.01"></polyline>
+                </svg>
+              </div>
+              <div class="preview-card__body">
+                <h3 class="preview-card__title" data-i18n="preview.b4.title">La feuille de route pas à pas sur 8 semaines</h3>
+                <p class="preview-card__text" data-i18n="preview.b4.text">
+                  Un programme structuré pour ancrer des rituels pérennes, reprogrammer tes pensées et installer une sérénité durable.
+                </p>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="ebook-preview__action">
+            <a href="#form" class="btn btn--primary" data-i18n="preview.cta">
+              Je veux recevoir mon E-book gratuit
+            </a>
+            <span class="ebook-preview__action-hint" data-i18n="preview.hint">⚡ Téléchargement immédiat et sans engagement</span>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ============================================================
        SECTION E — REGISTRATION FORM
   ============================================================ -->
   <section class="form-section" id="form">
     <div class="form-section__container">
 
       <div class="section-header animate-fade-up">
-        <span class="section-eyebrow" data-i18n="form.eyebrow">Accès gratuit</span>
+        <div class="form-badge-wrap">
+          <span class="section-eyebrow form-gift-badge" data-i18n="form.giftBadge">🎁 Offre de lancement • Téléchargement immédiat</span>
+        </div>
         <h2 class="section-title" data-i18n="form.title">Reçois ton E-book gratuitement.</h2>
         <p class="section-subtitle" data-i18n="form.subtitle">
           Remplis le formulaire ci-dessous pour accéder à ton guide gratuit.
@@ -993,6 +1133,7 @@
               data-i18n-placeholder="form.phonePlaceholder" placeholder="06 12 34 56 78" required />
           </div>
           <span class="form-error" id="err-phone" role="alert"></span>
+          <span class="form-hint" data-i18n="form.phoneHint">🔒 Ton numéro reste strictement privé. Aucun appel indésirable.</span>
         </div>
 
         <!-- 3. Email -->
@@ -1091,6 +1232,22 @@
             </svg>
           </span>
         </button>
+
+        <!-- Form guarantees -->
+        <div class="form-guarantees">
+          <div class="form-guarantee-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+            <span data-i18n="form.reassurance.free">100% Gratuit</span>
+          </div>
+          <div class="form-guarantee-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg>
+            <span data-i18n="form.reassurance.instant">Téléchargement Immédiat</span>
+          </div>
+          <div class="form-guarantee-pill">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            <span data-i18n="form.reassurance.privacy">Zéro Spam</span>
+          </div>
+        </div>
 
         <!-- Form-level error message -->
         <div class="form-global-error" id="formGlobalError" role="alert" aria-live="assertive"></div>
@@ -1299,6 +1456,20 @@
 
   <!-- Privacy policy anchor target -->
   <div id="privacy" aria-hidden="true"></div>
+
+  <!-- Floating Sticky CTA for Mobile -->
+  <aside class="sticky-mobile-cta" id="stickyMobileCta" aria-label="Accès rapide à l'E-book">
+    <div class="sticky-mobile-cta__inner">
+      <img src="Asset/ebook-cover.webp" alt="E-book" class="sticky-mobile-cta__thumb" width="34" height="48" loading="lazy" />
+      <div class="sticky-mobile-cta__info">
+        <span class="sticky-mobile-cta__tag" data-i18n="sticky.tag">Guide offert</span>
+        <span class="sticky-mobile-cta__title" data-i18n="sticky.title">Reprogrammer son esprit</span>
+      </div>
+      <a href="#form" class="btn btn--primary sticky-mobile-cta__btn" data-i18n="sticky.cta">
+        Obtenir
+      </a>
+    </div>
+  </aside>
 
   <script src="script.js"></script>
 </body>

@@ -668,11 +668,136 @@ p {
   letter-spacing: .14em;
   text-transform: uppercase;
   color: var(--color-champagne);
-  margin-bottom: var(--space-4);
+  margin-bottom: 0;
   padding: var(--space-2) var(--space-4);
   background: rgba(201,167,123,.12);
   border: 1px solid rgba(201,167,123,.3);
   border-radius: var(--radius-full);
+}
+
+.hero__badges-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  margin-bottom: var(--space-4);
+}
+
+.hero__social-proof {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  padding: 6px 14px;
+  border-radius: var(--radius-full);
+  border: 1px solid rgba(201, 167, 123, 0.38);
+  box-shadow: 0 2px 10px rgba(41, 42, 39, 0.05);
+}
+
+.hero__stars {
+  color: #D4AF37;
+  font-size: 0.95rem;
+  letter-spacing: 2px;
+  line-height: 1;
+}
+
+.hero__social-proof-text {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--color-charcoal);
+  white-space: nowrap;
+}
+
+.hero__cta-group {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+
+.hero__cta-reassurance {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.82rem;
+  color: color-mix(in srgb, var(--color-charcoal) 74%, transparent);
+  font-weight: 500;
+}
+
+.hero__cta-reassurance-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.hero__cta-reassurance-item svg {
+  color: var(--color-champagne);
+}
+
+.hero__cta-reassurance-sep {
+  opacity: 0.45;
+}
+
+/* Profile Frame & Floating E-book Badge */
+.hero__profile-frame {
+  position: relative;
+  display: inline-block;
+}
+
+.hero__floating-badge {
+  position: absolute;
+  bottom: 14px;
+  right: -12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 8px 16px 8px 10px;
+  border-radius: var(--radius-lg);
+  border: 1.5px solid rgba(201, 167, 123, 0.5);
+  box-shadow: 0 12px 32px rgba(41, 42, 39, 0.14);
+  text-decoration: none;
+  transition: transform var(--transition-base), box-shadow var(--transition-base);
+  z-index: 3;
+}
+
+.hero__floating-badge:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 16px 40px rgba(201, 167, 123, 0.28);
+}
+
+.hero__floating-cover {
+  width: 44px;
+  height: 62px;
+  border-radius: 4px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  flex-shrink: 0;
+}
+
+.hero__floating-text {
+  display: flex;
+  flex-direction: column;
+}
+
+.hero__floating-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-deep-sage);
+}
+
+.hero__floating-title {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-charcoal);
+  white-space: nowrap;
 }
 
 .hero__title {
@@ -1948,6 +2073,161 @@ html[dir="rtl"] .testimonials__belt { direction: ltr; }
 
 
 /* ================================================================
+   10c. SECTION PREVIEW — WHAT'S INSIDE THE E-BOOK
+================================================================ */
+.ebook-preview-section {
+  background: var(--color-warm-white);
+  padding: var(--space-24) 0;
+  position: relative;
+  border-top: 1px solid rgba(201, 167, 123, 0.2);
+  border-bottom: 1px solid rgba(201, 167, 123, 0.2);
+}
+
+.ebook-preview__container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 var(--space-8);
+}
+
+.ebook-preview__grid {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: var(--space-12);
+  align-items: center;
+  margin-top: var(--space-8);
+}
+
+.ebook-preview__visual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ebook-preview__cover-wrap {
+  position: relative;
+  display: inline-block;
+  padding: 10px;
+}
+
+.ebook-preview__cover-img {
+  width: 280px;
+  height: auto;
+  aspect-ratio: 1 / 1.414;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  box-shadow: 0 20px 50px rgba(41, 42, 39, 0.18), 0 0 0 1.5px rgba(201, 167, 123, 0.4);
+  transition: transform var(--transition-slow), box-shadow var(--transition-slow);
+}
+
+.ebook-preview__cover-wrap:hover .ebook-preview__cover-img {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 28px 60px rgba(201, 167, 123, 0.28);
+}
+
+.ebook-preview__tag {
+  position: absolute;
+  bottom: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--color-charcoal);
+  color: var(--color-warm-white);
+  padding: 6px 16px;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(201, 167, 123, 0.5);
+}
+
+.ebook-preview__tag-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #25D366;
+  box-shadow: 0 0 8px #25D366;
+}
+
+.ebook-preview__content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+.preview-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.preview-card {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  padding: var(--space-4) var(--space-5);
+  background: rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(201, 167, 123, 0.28);
+  border-radius: var(--radius-md);
+  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.preview-card:hover {
+  transform: translateX(4px);
+  border-color: var(--color-champagne);
+  box-shadow: 0 6px 20px rgba(201, 167, 123, 0.12);
+  background: #FFFFFF;
+}
+
+.preview-card__icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(201, 167, 123, 0.15);
+  color: var(--color-champagne);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.preview-card__body {
+  flex: 1;
+}
+
+.preview-card__title {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--color-charcoal);
+  margin: 0 0 4px;
+}
+
+.preview-card__text {
+  font-size: 0.93rem;
+  color: color-mix(in srgb, var(--color-charcoal) 76%, transparent);
+  line-height: 1.55;
+  margin: 0;
+}
+
+.ebook-preview__action {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+}
+
+.ebook-preview__action-hint {
+  font-size: 0.82rem;
+  color: var(--color-deep-sage);
+  font-weight: 500;
+}
+
+
+/* ================================================================
    11. FORM SECTION
 ================================================================ */
 .form-section {
@@ -1978,6 +2258,18 @@ html[dir="rtl"] .testimonials__belt { direction: ltr; }
   position: relative;
   z-index: 2;
   margin-bottom: var(--space-10);
+}
+
+.form-badge-wrap {
+  margin-bottom: var(--space-3);
+}
+
+.form-gift-badge {
+  background: rgba(201, 167, 123, 0.35) !important;
+  color: #FFF6E6 !important;
+  border: 1.5px solid var(--color-champagne) !important;
+  box-shadow: 0 4px 16px rgba(201, 167, 123, 0.45) !important;
+  display: inline-block;
 }
 
 .form-section .section-eyebrow {
@@ -2107,6 +2399,15 @@ html[dir="rtl"] .testimonials__belt { direction: ltr; }
   margin: 0;
 }
 
+.form-hint {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--color-deep-sage);
+  margin-top: 6px;
+  font-weight: 500;
+  opacity: 0.9;
+}
+
 #fg-interest {
   margin-bottom: var(--space-4);
 }
@@ -2139,6 +2440,32 @@ html[dir="rtl"] .testimonials__belt { direction: ltr; }
   color: var(--color-champagne);
   text-decoration: underline;
   text-underline-offset: 2px;
+}
+
+/* Form Guarantees */
+.form-guarantees {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2) var(--space-3);
+  flex-wrap: wrap;
+  margin-top: var(--space-4);
+}
+
+.form-guarantee-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.78rem;
+  color: color-mix(in srgb, var(--color-charcoal) 72%, transparent);
+  font-weight: 600;
+  background: rgba(237, 236, 227, 0.65);
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+}
+
+.form-guarantee-pill svg {
+  color: var(--color-champagne);
 }
 
 /* Global form error */
@@ -2591,6 +2918,89 @@ html[dir="rtl"] .testimonials__belt { direction: ltr; }
 
 
 /* ================================================================
+   12b. STICKY MOBILE CTA BAR
+================================================================ */
+.sticky-mobile-cta {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .sticky-mobile-cta {
+    display: block;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 998;
+    background: rgba(35, 38, 35, 0.96);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-top: 1.5px solid rgba(201, 167, 123, 0.45);
+    box-shadow: 0 -8px 26px rgba(0, 0, 0, 0.35);
+    padding: 10px 16px;
+    transform: translateY(115%);
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+  }
+
+  .sticky-mobile-cta.is-visible {
+    transform: translateY(0);
+  }
+
+  .sticky-mobile-cta__inner {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .sticky-mobile-cta__thumb {
+    width: 34px;
+    height: 48px;
+    border-radius: 4px;
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    flex-shrink: 0;
+  }
+
+  .sticky-mobile-cta__info {
+    flex: 1;
+    min-width: 0;
+    text-align: left;
+  }
+
+  .sticky-mobile-cta__tag {
+    display: block;
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--color-champagne);
+    line-height: 1.2;
+  }
+
+  .sticky-mobile-cta__title {
+    display: block;
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #FFFFFF;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    line-height: 1.3;
+  }
+
+  .sticky-mobile-cta__btn {
+    padding: 9px 18px !important;
+    font-size: 0.85rem !important;
+    font-weight: 700;
+    flex-shrink: 0;
+    white-space: nowrap;
+  }
+}
+
+
+/* ================================================================
    13. FOOTER
 ================================================================ */
 .footer {
@@ -2808,6 +3218,11 @@ html[dir="rtl"] .testimonials__belt { direction: ltr; }
 
   .hero__subtitle { margin: 0 auto var(--space-10); }
 
+  /* Hero optimizations on tablet */
+  .hero__badges-row { justify-content: center; }
+  .hero__cta-group { align-items: center; }
+  .hero__cta-reassurance { justify-content: center; }
+
   /* Photo stacks below text on tablet — centred */
   .hero__profile { order: -1; }
   .hero__profile-img {
@@ -2826,6 +3241,23 @@ html[dir="rtl"] .testimonials__belt { direction: ltr; }
   /* Social icons — centred on tablet */
   .hero__social { align-items: center; }
   .hero__social-label { text-align: center; }
+
+  /* E-book Preview Tablet */
+  .ebook-preview__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+  .ebook-preview__visual {
+    order: -1;
+  }
+  .ebook-preview__action {
+    align-items: center;
+    text-align: center;
+  }
+  .ebook-preview__action .btn {
+    width: 100%;
+    max-width: 420px;
+  }
 
   /* Benefits */
   .benefits__showcase {
@@ -2913,6 +3345,42 @@ html[dir="rtl"] .testimonials__belt { direction: ltr; }
   /* Hero */
   .hero__container { padding: var(--space-12) var(--space-5); }
 
+  .hero__badges-row {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  .hero__cta-reassurance {
+    flex-direction: column;
+    gap: 6px;
+    align-items: center;
+  }
+  .hero__cta-reassurance-sep {
+    display: none;
+  }
+  .hero__profile-frame {
+    display: inline-block;
+  }
+  .hero__floating-badge {
+    bottom: -16px;
+    right: 50%;
+    transform: translateX(50%);
+    padding: 6px 12px;
+  }
+  .hero__floating-badge:hover {
+    transform: translateX(50%) translateY(-2px);
+  }
+  .preview-card {
+    padding: var(--space-4);
+  }
+  .preview-card__title {
+    font-size: 1.05rem;
+  }
+  .form-guarantees {
+    flex-direction: column;
+    gap: 6px;
+  }
+
   .hero__profile-img {
     width: 180px;
     height: 180px;
@@ -2981,6 +3449,20 @@ html[dir="rtl"] {
   .hero__text { text-align: right; }
   .hero__subtitle { margin-right: 0; margin-left: auto; }
 
+  /* Hero optimizations RTL */
+  .hero__badges-row { justify-content: flex-start; }
+  .hero__cta-group { align-items: flex-start; }
+  .hero__floating-badge { right: auto; left: -14px; }
+  .hero__floating-badge:hover { transform: translateY(-4px) scale(1.03); }
+
+  /* E-book Preview RTL */
+  .preview-card { text-align: right; }
+  .preview-card:hover { transform: translateX(-4px); }
+  .ebook-preview__action { align-items: flex-start; }
+
+  /* Sticky CTA RTL */
+  .sticky-mobile-cta__info { text-align: right; }
+
   /* Social icons — right-aligned in RTL */
   .hero__social { align-items: flex-end; }
   .hero__social-label { text-align: right; }
@@ -3042,10 +3524,18 @@ html[dir="rtl"] {
 
   @media (max-width: 900px) {
     .hero__text { text-align: center; }
+    .hero__badges-row { justify-content: center; }
+    .hero__cta-group { align-items: center; }
+    .ebook-preview__action { align-items: center; }
     .about__text { align-items: center; text-align: center; }
     .footer__container { text-align: center; }
     .footer__links { align-items: center; justify-content: center; }
     .footer__lang { align-items: center; }
     .footer__tagline { margin: 0 auto; }
+  }
+
+  @media (max-width: 600px) {
+    .hero__floating-badge { left: 50%; right: auto; transform: translateX(-50%); }
+    .hero__floating-badge:hover { transform: translateX(-50%) translateY(-2px); }
   }
 }

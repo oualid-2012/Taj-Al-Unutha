@@ -76,12 +76,33 @@ const translations = {
 
     // Hero
     'hero.eyebrow':          'E-book gratuit',
+    'hero.socialProof':       '+250 femmes accompagnées',
     'hero.title':            'Et si tu prenais enfin\nle temps de revenir à toi\u00a0?',
     'hero.subtitle':         'Découvre les clés pour mieux te connaître, comprendre tes émotions et révéler ton potentiel.',
     'hero.cta':              'Je découvre mon E-book gratuit',
+    'hero.reassurance.free':    'Téléchargement 100% gratuit',
+    'hero.reassurance.instant': 'Accès immédiat',
     'hero.badge':            'GRATUIT',
     'hero.ebookPlaceholder': 'Couverture\nE-book',
+    'hero.floatingTag':       'Offre spéciale',
+    'hero.floatingTitle':     'Guide PDF Offert',
     'hero.social.label':     'Restons connectés',
+
+    // Preview
+    'preview.eyebrow':   'Au cœur du guide',
+    'preview.title':     'Ce que tu vas découvrir dans ton E-book gratuit',
+    'preview.subtitle':  'Un condensé d\'outils concrets et de bienveillance pour transformer tes émotions en force et apaiser ton esprit.',
+    'preview.tag':       'Format PDF Téléchargeable',
+    'preview.b1.title':  'Comprendre les signaux cachés de ton corps',
+    'preview.b1.text':   'Apprends à identifier les tensions physiques comme des messagères de tes émotions non exprimées et libère-les en douceur.',
+    'preview.b2.title':  'La méthode anti-stress en 5 minutes',
+    'preview.b2.text':   'Des exercices de respiration consciente et d\'ancrage pour calmer instantanément la surcharge mentale et l\'anxiété.',
+    'preview.b3.title':  'Reconnecter à ta féminité et à ta confiance',
+    'preview.b3.text':   'Ose poser tes limites sans culpabilité, cultive ta sécurité intérieure et incarne pleinement la femme libre que tu es.',
+    'preview.b4.title':  'La feuille de route pas à pas sur 8 semaines',
+    'preview.b4.text':   'Un programme structuré pour ancrer des rituels pérennes, reprogrammer tes pensées et installer une sérénité durable.',
+    'preview.cta':       'Je veux recevoir mon E-book gratuit',
+    'preview.hint':      '⚡ Téléchargement immédiat et sans engagement',
 
     // Benefits (legacy keys preserved for fallback)
     'benefits.eyebrow':    'Ce que tu vas découvrir',
@@ -201,12 +222,14 @@ const translations = {
 
     // Form
     'form.eyebrow':   'Accès gratuit',
+    'form.giftBadge': '🎁 Offre de lancement • Téléchargement immédiat',
     'form.title':     'Reçois ton E-book gratuitement.',
     'form.subtitle':  'Remplis le formulaire ci-dessous pour accéder à ton guide gratuit.',
     'form.nameLabel':       'Prénom et nom',
     'form.namePlaceholder': 'Ton prénom et nom',
     'form.phoneLabel':       'Numéro de téléphone',
     'form.phonePlaceholder': '06 12 34 56 78',
+    'form.phoneHint':        '🔒 Ton numéro reste strictement privé. Aucun appel indésirable.',
     'form.countrySearch':    'Rechercher un pays…',
     'form.emailLabel':       'Adresse e-mail',
     'form.emailPlaceholder': 'ton@email.com',
@@ -237,8 +260,16 @@ const translations = {
     'form.privacyLink':      'politique de confidentialité',
     'form.marketingConsent': 'J\'accepte de recevoir des actualités et informations de Taj Al-Unutha. (Facultatif — tu peux te désabonner à tout moment.)',
 
-    // Submit
+    // Submit & Guarantees
     'form.submit': 'Je reçois mon E-book gratuit',
+    'form.reassurance.free':    '100% Gratuit',
+    'form.reassurance.instant': 'Téléchargement Immédiat',
+    'form.reassurance.privacy': 'Zéro Spam',
+
+    // Sticky Mobile CTA
+    'sticky.tag':   'Guide offert',
+    'sticky.title': 'Reprogrammer son esprit',
+    'sticky.cta':   'Obtenir',
 
     // Validation errors
     'err.name.required':  'Merci d\'indiquer ton prénom et nom.',
@@ -278,12 +309,33 @@ const translations = {
 
     // Hero
     'hero.eyebrow':          'كتاب إلكتروني مجاني',
+    'hero.socialProof':       '+250 سيدة تمّت مرافقتهن',
     'hero.title':            'ماذا لو أخذت وقتًا للعودة إلى نفسك؟',
     'hero.subtitle':         'اكتشفي مفاتيح معرفة الذات، فهم مشاعرك، والكشف عن إمكاناتك الحقيقية.',
     'hero.cta':              'اكتشفي كتابي الإلكتروني المجاني',
+    'hero.reassurance.free':    'تحميل مجاني 100%',
+    'hero.reassurance.instant': 'وصول فوري',
     'hero.badge':            'مجاني',
     'hero.ebookPlaceholder': 'غلاف\nالكتاب الإلكتروني',
+    'hero.floatingTag':       'عرض خاص',
+    'hero.floatingTitle':     'دليل PDF مجاني',
     'hero.social.label':     'لنبقَ على تواصل',
+
+    // Preview
+    'preview.eyebrow':   'في جوهر الدليل',
+    'preview.title':     'ما ستكتشفينه في كتابكِ الإلكتروني المجاني',
+    'preview.subtitle':  'خلاصة أدوات عملية مليئة باللطف لتحويل مشاعركِ إلى مصدر قوة وتهدئة عقلكِ.',
+    'preview.tag':       'صيغة PDF قابلة للتحميل',
+    'preview.b1.title':  'فهم إشارات جسدكِ الخفية',
+    'preview.b1.text':   'تعلّمي التعرّف على التوترات الجسدية كرسائل لمشاعركِ غير المعبر عنها، وحرريها برفق ولطف.',
+    'preview.b2.title':  'طريقة مضادة للتوتر في 5 دقائق',
+    'preview.b2.text':   'تمارين تنفس واعي وتجذير لتهدئة الضغط الذهني والقلق بشكل فوري.',
+    'preview.b3.title':  'إعادة الاتصال بأنوثتكِ وثقتكِ',
+    'preview.b3.text':   'تجرئي على وضع حدودكِ دون شعور بالذنب، وعززي أمانكِ الداخلي لتجسيد المرأة الحرة التي أنتِ عليها.',
+    'preview.b4.title':  'خارطة طريق خطوة بخطوة على مدى 8 أسابيع',
+    'preview.b4.text':   'برنامج منظم لتثبيت عادات دائمة وإعادة برمجة أفكاركِ وإرساء سلام داخلي مستدام.',
+    'preview.cta':       'أريد استلام كتابي الإلكتروني مجاناً',
+    'preview.hint':      '⚡ تحميل فوري وبدون أي التزام',
 
     // Benefits (legacy keys preserved for fallback)
     'benefits.eyebrow':    'ما ستكتشفينه',
@@ -403,12 +455,14 @@ const translations = {
 
     // Form
     'form.eyebrow':   'وصول مجاني',
+    'form.giftBadge': '🎁 عرض الإطلاق • تحميل فوري',
     'form.title':     'احصلي على كتابك الإلكتروني مجانًا.',
     'form.subtitle':  'املئي النموذج أدناه للوصول إلى دليلك المجاني.',
     'form.nameLabel':       'الاسم الكامل',
     'form.namePlaceholder': 'اسمك الكامل',
     'form.phoneLabel':       'رقم الهاتف',
     'form.phonePlaceholder': '06 12 34 56 78',
+    'form.phoneHint':        '🔒 رقم هاتفكِ يظل سرياً تماماً. لا اتصالات غير مرغوب فيها.',
     'form.countrySearch':    'ابحثي عن دولة…',
     'form.emailLabel':       'البريد الإلكتروني',
     'form.emailPlaceholder': 'بريدك@الإلكتروني.com',
@@ -439,8 +493,16 @@ const translations = {
     'form.privacyLink':      'سياسة الخصوصية',
     'form.marketingConsent': 'أوافق على تلقّي أخبار ومعلومات من تاج الأنوثة. (اختياري — يمكنكِ إلغاء الاشتراك في أي وقت.)',
 
-    // Submit
+    // Submit & Guarantees
     'form.submit': 'احصلي على كتابي الإلكتروني المجاني',
+    'form.reassurance.free':    'مجاني 100%',
+    'form.reassurance.instant': 'تحميل فوري',
+    'form.reassurance.privacy': 'بدون رسائل مزعجة',
+
+    // Sticky Mobile CTA
+    'sticky.tag':   'دليل هدية',
+    'sticky.title': 'إعادة برمجة العقل',
+    'sticky.cta':   'الحصول عليه',
 
     // Validation errors
     'err.name.required':  'يرجى إدخال اسمك الكامل.',
@@ -480,12 +542,33 @@ const translations = {
 
     // Hero
     'hero.eyebrow':          'Free E-book',
+    'hero.socialProof':       '+250 women guided',
     'hero.title':            'What if you finally took\nthe time to come back to yourself?',
     'hero.subtitle':         'Discover the keys to knowing yourself better, understanding your emotions, and revealing your potential.',
     'hero.cta':              'Discover my free E-book',
+    'hero.reassurance.free':    '100% Free download',
+    'hero.reassurance.instant': 'Instant access',
     'hero.badge':            'FREE',
     'hero.ebookPlaceholder': 'E-book\nCover',
+    'hero.floatingTag':       'Special offer',
+    'hero.floatingTitle':     'Free PDF Guide',
     'hero.social.label':     'Let\'s stay connected',
+
+    // Preview
+    'preview.eyebrow':   'Inside the guide',
+    'preview.title':     'What you will discover in your free E-book',
+    'preview.subtitle':  'A rich set of practical tools and compassionate guidance to turn your emotions into strength and soothe your mind.',
+    'preview.tag':       'Downloadable PDF Format',
+    'preview.b1.title':  'Understand the hidden signals of your body',
+    'preview.b1.text':   'Learn to identify bodily tension as messengers of unexpressed emotions and gently release them.',
+    'preview.b2.title':  'The 5-minute anti-stress method',
+    'preview.b2.text':   'Mindful breathing and grounding exercises to instantly relieve mental overload and anxiety.',
+    'preview.b3.title':  'Reconnect with your authentic femininity and confidence',
+    'preview.b3.text':   'Dare to set boundaries without guilt, nurture your inner safety, and fully embody the free woman you are.',
+    'preview.b4.title':  'The step-by-step 8-week roadmap',
+    'preview.b4.text':   'A structured path to establish enduring self-care rituals, rewire your thoughts, and cultivate lasting peace.',
+    'preview.cta':       'I want my free E-book',
+    'preview.hint':      '⚡ Instant download with no strings attached',
 
     // Benefits (legacy keys preserved for fallback)
     'benefits.eyebrow':    'What you will discover',
@@ -605,12 +688,14 @@ const translations = {
 
     // Form
     'form.eyebrow':   'Free access',
+    'form.giftBadge': '🎁 Launch Gift • Instant Download',
     'form.title':     'Receive your E-book for free.',
     'form.subtitle':  'Fill in the form below to access your free guide.',
     'form.nameLabel':       'Full name',
     'form.namePlaceholder': 'Your full name',
     'form.phoneLabel':       'Phone number',
     'form.phonePlaceholder': '+1 234 567 8900',
+    'form.phoneHint':        '🔒 Your phone number stays strictly confidential. Zero unsolicited calls.',
     'form.countrySearch':    'Search for a country…',
     'form.emailLabel':       'Email address',
     'form.emailPlaceholder': 'your@email.com',
@@ -641,8 +726,16 @@ const translations = {
     'form.privacyLink':      'privacy policy',
     'form.marketingConsent': 'I agree to receive news and information from Taj Al-Unutha. (Optional — you can unsubscribe at any time.)',
 
-    // Submit
+    // Submit & Guarantees
     'form.submit': 'Receive my free E-book',
+    'form.reassurance.free':    '100% Free',
+    'form.reassurance.instant': 'Instant Download',
+    'form.reassurance.privacy': 'Zero Spam',
+
+    // Sticky Mobile CTA
+    'sticky.tag':   'Free guide',
+    'sticky.title': 'Rewiring the Mind',
+    'sticky.cta':   'Get it',
 
     // Validation errors
     'err.name.required':  'Please enter your full name.',
@@ -1706,6 +1799,43 @@ function initAnimations() {
 }
 
 
+function initStickyMobileCta() {
+  const sticky = document.getElementById('stickyMobileCta');
+  const hero = document.getElementById('hero');
+  const form = document.getElementById('form');
+  if (!sticky || !hero || !form) return;
+
+  let isHeroVisible = true;
+  let isFormVisible = false;
+
+  function updateSticky() {
+    if (!isHeroVisible && !isFormVisible && window.scrollY > 300) {
+      sticky.classList.add('is-visible');
+    } else {
+      sticky.classList.remove('is-visible');
+    }
+  }
+
+  if ('IntersectionObserver' in window) {
+    const heroObserver = new IntersectionObserver(([entry]) => {
+      isHeroVisible = entry.isIntersecting;
+      updateSticky();
+    }, { threshold: 0.1 });
+    heroObserver.observe(hero);
+
+    const formObserver = new IntersectionObserver(([entry]) => {
+      isFormVisible = entry.isIntersecting;
+      updateSticky();
+    }, { threshold: 0.1 });
+    formObserver.observe(form);
+  }
+
+  window.addEventListener('scroll', updateSticky, { passive: true });
+  window.addEventListener('resize', updateSticky, { passive: true });
+  updateSticky();
+}
+
+
 /* ================================================================
    12. INIT — Bootstrap everything when the DOM is ready
    ================================================================ */
@@ -1737,6 +1867,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 7b. Testimonials auto-play carousel & modal
   initTestimonialsCarousel();
+
+  // 7c. Floating sticky CTA for mobile
+  initStickyMobileCta();
 
   // 8. Active nav links on scroll (optional enhancement)
   const sections = document.querySelectorAll('section[id]');
