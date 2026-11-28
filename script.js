@@ -1288,13 +1288,18 @@ function validateForm() {
  * Collects all form values into an object ready for submission.
  */
 function collectFormData() {
+  const phoneVal = document.getElementById('phoneInput').value.trim();
+  // Prefix with single quote so spreadsheet engines (Google Sheets, Excel) treat it strictly as text, not a formula (=+...)
+  const phoneFormatted = "'" + selectedCountry.dialCode + ' ' + phoneVal;
+
   return {
     fullName:         document.getElementById('fullName').value.trim(),
     countryCode:      selectedCountry.dialCode,
     countryName:      selectedCountry.name,
     countryIso:       selectedCountry.code,
-    phone:            document.getElementById('phoneInput').value.trim(),
-    fullPhone:        selectedCountry.dialCode + ' ' + document.getElementById('phoneInput').value.trim(),
+    phone:            phoneVal,
+    fullPhone:        phoneFormatted,
+    rawPhone:         selectedCountry.dialCode + ' ' + phoneVal,
     email:            document.getElementById('emailInput').value.trim(),
     interest:         (document.querySelector('.interest-radio:checked') || {}).value || '',
     followupAnswer:   document.getElementById('followupAnswer').value.trim(),
