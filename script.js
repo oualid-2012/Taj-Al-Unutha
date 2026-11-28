@@ -76,7 +76,7 @@ const translations = {
 
     // Hero
     'hero.eyebrow':          'E-book gratuit',
-    'hero.socialProof':       '+250 femmes accompagnées',
+    'hero.socialProof':       'Des centaines de femmes accompagnées',
     'hero.title':            'Et si tu prenais enfin\nle temps de revenir à toi\u00a0?',
     'hero.subtitle':         'Découvre les clés pour mieux te connaître, comprendre tes émotions et révéler ton potentiel.',
     'hero.cta':              'Je découvre mon E-book gratuit',
@@ -309,7 +309,7 @@ const translations = {
 
     // Hero
     'hero.eyebrow':          'كتاب إلكتروني مجاني',
-    'hero.socialProof':       '+250 سيدة تمّت مرافقتهن',
+    'hero.socialProof':       'مئات السيدات تمّت مرافقتهن',
     'hero.title':            'ماذا لو أخذت وقتًا للعودة إلى نفسك؟',
     'hero.subtitle':         'اكتشفي مفاتيح معرفة الذات، فهم مشاعرك، والكشف عن إمكاناتك الحقيقية.',
     'hero.cta':              'اكتشفي كتابي الإلكتروني المجاني',
@@ -542,7 +542,7 @@ const translations = {
 
     // Hero
     'hero.eyebrow':          'Free E-book',
-    'hero.socialProof':       '+250 women guided',
+    'hero.socialProof':       'Hundreds of women guided',
     'hero.title':            'What if you finally took\nthe time to come back to yourself?',
     'hero.subtitle':         'Discover the keys to knowing yourself better, understanding your emotions, and revealing your potential.',
     'hero.cta':              'Discover my free E-book',
@@ -968,6 +968,9 @@ const COUNTRIES = [
    4. LANGUAGE MANAGER
    ================================================================ */
 let currentLang = sessionStorage.getItem('taj-lang') || CONFIG.defaultLang;
+if (currentLang !== 'fr' && currentLang !== 'ar') {
+  currentLang = 'fr';
+}
 
 const langMeta = {
   fr: { code: 'FR', label: 'Français', dir: 'ltr' },
