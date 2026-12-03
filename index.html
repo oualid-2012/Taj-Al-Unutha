@@ -6,7 +6,7 @@
   <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-PWVD2H4K"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
+    function gtag() { dataLayer.push(arguments); }
     gtag('js', new Date());
   </script>
 
@@ -117,7 +117,8 @@
           <span class="hero__eyebrow" data-i18n="hero.eyebrow">E-book gratuit</span>
           <div class="hero__social-proof">
             <span class="hero__stars" aria-label="5 étoiles">★★★★★</span>
-            <span class="hero__social-proof-text" data-i18n="hero.socialProof">Des centaines de femmes accompagnées</span>
+            <span class="hero__social-proof-text" data-i18n="hero.socialProof">Des centaines de femmes
+              accompagnées</span>
           </div>
         </div>
 
@@ -127,19 +128,26 @@
         <p class="hero__subtitle" data-i18n="hero.subtitle">
           Découvre les clés pour mieux te connaître, comprendre tes émotions et révéler ton potentiel.
         </p>
-        
+
         <div class="hero__cta-group">
           <a href="#form" class="btn btn--primary hero__cta" data-i18n="hero.cta">
             Je découvre mon E-book gratuit
           </a>
           <div class="hero__cta-reassurance">
             <span class="hero__cta-reassurance-item">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
               <span data-i18n="hero.reassurance.free">Téléchargement 100% gratuit</span>
             </span>
             <span class="hero__cta-reassurance-sep">·</span>
             <span class="hero__cta-reassurance-item">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                aria-hidden="true">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+              </svg>
               <span data-i18n="hero.reassurance.instant">Accès immédiat</span>
             </span>
           </div>
@@ -212,7 +220,8 @@
           <img src="Asset/latifa-profile.webp" alt="Latifa — Taj Al-Unutha" class="hero__profile-img" loading="eager"
             decoding="async" width="420" height="420" />
           <a href="#form" class="hero__floating-badge" aria-label="Accéder au guide gratuit">
-            <img src="Asset/ebook-cover.webp" alt="Couverture E-book" class="hero__floating-cover" width="46" height="65" />
+            <img src="Asset/ebook-cover.webp" alt="Couverture E-book" class="hero__floating-cover" width="46"
+              height="65" />
             <div class="hero__floating-text">
               <span class="hero__floating-tag" data-i18n="hero.floatingTag">Offre spéciale</span>
               <span class="hero__floating-title" data-i18n="hero.floatingTitle">Guide PDF Offert</span>
@@ -669,7 +678,7 @@
     <div class="about__container">
 
       <!-- YouTube Trailer Player side (0:28 – 0:59 preview -> Continue on YouTube) -->
-      <div class="about__media animate-fade-left">
+      <div class="about__media animate-fade-up">
         <div class="about-video-card" id="aboutTrailerCard">
 
           <!-- Top badge bar -->
@@ -688,14 +697,13 @@
             <div id="aboutYtPlayer" class="about-video-stage__iframe"></div>
 
             <!-- Click-capture shield while playing (prevents seeking past 0:59 & lets user tap to play/pause) -->
-            <button type="button" class="about-video-stage__shield" id="aboutTrailerShield"
-              aria-label="Pause / Lecture" hidden></button>
+            <button type="button" class="about-video-stage__shield" id="aboutTrailerShield" aria-label="Pause / Lecture"
+              hidden></button>
 
             <!-- Initial Poster Overlay -->
             <div class="about-video-poster" id="aboutTrailerPoster">
               <img src="https://i.ytimg.com/vi/TEHthuB6u3c/maxresdefault.jpg"
-                onerror="this.onerror=null;this.src='Asset/sectionplay 1.webp';"
-                alt="Aperçu vidéo — Taj Al-Unutha"
+                onerror="this.onerror=null;this.src='Asset/sectionplay 1.webp';" alt="Aperçu vidéo — Taj Al-Unutha"
                 class="about-video-poster__img" id="aboutTrailerPosterImg" loading="lazy" width="640" height="360" />
               <div class="about-video-poster__scrim" aria-hidden="true"></div>
               <button type="button" class="about-video-play-btn" id="aboutTrailerPlayBtn"
@@ -713,7 +721,8 @@
               <div class="about-video-gate__content">
                 <div class="about-video-gate__icon" aria-hidden="true">
                   <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M22.54 6.42a2.78 2.78 0 0 0-1.955-1.966C18.88 4 12 4 12 4s-6.88 0-8.585.454A2.78 2.78 0 0 0 1.46 6.42 29.1 29.1 0 0 0 1 12a29.1 29.1 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.955 1.966C5.12 20 12 20 12 20s6.88 0 8.585-.454a2.78 2.78 0 0 0 1.955-1.966A29.1 29.1 0 0 0 23 12a29.1 29.1 0 0 0-.46-5.58z" />
+                    <path
+                      d="M22.54 6.42a2.78 2.78 0 0 0-1.955-1.966C18.88 4 12 4 12 4s-6.88 0-8.585.454A2.78 2.78 0 0 0 1.46 6.42 29.1 29.1 0 0 0 1 12a29.1 29.1 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.955 1.966C5.12 20 12 20 12 20s6.88 0 8.585-.454a2.78 2.78 0 0 0 1.955-1.966A29.1 29.1 0 0 0 23 12a29.1 29.1 0 0 0-.46-5.58z" />
                     <polygon points="9.75,15.02 15.5,12 9.75,8.98 9.75,15.02" fill="#FFFFFF" />
                   </svg>
                 </div>
@@ -725,7 +734,8 @@
                   <a href="https://www.youtube.com/watch?v=TEHthuB6u3c&t=59s" id="aboutTrailerYoutubeCta"
                     class="btn about-video-gate__yt-btn" target="_blank" rel="noopener noreferrer">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                      <path d="M22.54 6.42a2.78 2.78 0 0 0-1.955-1.966C18.88 4 12 4 12 4s-6.88 0-8.585.454A2.78 2.78 0 0 0 1.46 6.42 29.1 29.1 0 0 0 1 12a29.1 29.1 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.955 1.966C5.12 20 12 20 12 20s6.88 0 8.585-.454a2.78 2.78 0 0 0 1.955-1.966A29.1 29.1 0 0 0 23 12a29.1 29.1 0 0 0-.46-5.58z" />
+                      <path
+                        d="M22.54 6.42a2.78 2.78 0 0 0-1.955-1.966C18.88 4 12 4 12 4s-6.88 0-8.585.454A2.78 2.78 0 0 0 1.46 6.42 29.1 29.1 0 0 0 1 12a29.1 29.1 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.955 1.966C5.12 20 12 20 12 20s6.88 0 8.585-.454a2.78 2.78 0 0 0 1.955-1.966A29.1 29.1 0 0 0 23 12a29.1 29.1 0 0 0-.46-5.58z" />
                       <polygon points="9.75,15.02 15.5,12 9.75,8.98 9.75,15.02" fill="#FFFFFF" />
                     </svg>
                     <span data-i18n="about.video.continueYoutube">Continuer sur YouTube</span>
@@ -751,7 +761,8 @@
                 <rect x="6" y="4" width="4" height="16" rx="1"></rect>
                 <rect x="14" y="4" width="4" height="16" rx="1"></rect>
               </svg>
-              <svg class="icon-play" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" hidden>
+              <svg class="icon-play" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"
+                hidden>
                 <polygon points="6,4 20,12 6,20"></polygon>
               </svg>
             </button>
@@ -783,7 +794,8 @@
             <a href="https://www.youtube.com/watch?v=TEHthuB6u3c&t=59s" id="aboutTrailerFooterLink"
               class="about-video-card__yt-link" target="_blank" rel="noopener noreferrer">
               <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                <path d="M22.54 6.42a2.78 2.78 0 0 0-1.955-1.966C18.88 4 12 4 12 4s-6.88 0-8.585.454A2.78 2.78 0 0 0 1.46 6.42 29.1 29.1 0 0 0 1 12a29.1 29.1 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.955 1.966C5.12 20 12 20 12 20s6.88 0 8.585-.454a2.78 2.78 0 0 0 1.955-1.966A29.1 29.1 0 0 0 23 12a29.1 29.1 0 0 0-.46-5.58z" />
+                <path
+                  d="M22.54 6.42a2.78 2.78 0 0 0-1.955-1.966C18.88 4 12 4 12 4s-6.88 0-8.585.454A2.78 2.78 0 0 0 1.46 6.42 29.1 29.1 0 0 0 1 12a29.1 29.1 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.955 1.966C5.12 20 12 20 12 20s6.88 0 8.585-.454a2.78 2.78 0 0 0 1.955-1.966A29.1 29.1 0 0 0 23 12a29.1 29.1 0 0 0-.46-5.58z" />
                 <polygon points="9.75,15.02 15.5,12 9.75,8.98 9.75,15.02" fill="#FFFFFF" />
               </svg>
               <span data-i18n="about.video.watchFull">Voir la vidéo complète sur YouTube</span>
@@ -794,27 +806,6 @@
         </div>
       </div>
 
-      <!-- Text side -->
-      <div class="about__text animate-fade-right">
-        <span class="section-eyebrow" data-i18n="about.eyebrow">À propos</span>
-        <h2 class="section-title" data-i18n="about.title">Taj Al-Unutha</h2>
-        <p class="about__lead" data-i18n="about.lead">
-          Un espace dédié à celles et ceux qui souhaitent se redécouvrir, se comprendre et s'épanouir.
-        </p>
-        <!-- EDITABLE BIOGRAPHY — Update this text to match Latifa's real biography -->
-        <p class="about__bio" data-i18n="about.bio1">
-          Taj Al-Unutha accueille toutes les personnes en quête de développement personnel et de connaissance de soi,
-          avec un contenu particulièrement dédié au bien-être féminin et à la féminité authentique.
-        </p>
-        <p class="about__bio" data-i18n="about.bio2">
-          Ce projet est né d'une conviction profonde : chaque femme porte en elle une sagesse et une beauté uniques. Il
-          suffit parfois d'un guide pour commencer à les révéler.
-        </p>
-        <!-- CTA -->
-        <a href="#form" class="btn btn--outline" data-i18n="about.cta">
-          Découvrir l'E-book
-        </a>
-      </div>
 
     </div>
   </section>
@@ -1090,7 +1081,8 @@
         <span class="section-eyebrow" data-i18n="preview.eyebrow">Au cœur du guide</span>
         <h2 class="section-title" data-i18n="preview.title">Ce que tu vas découvrir dans ton E-book gratuit</h2>
         <p class="section-subtitle" data-i18n="preview.subtitle">
-          Un condensé d'outils concrets et de bienveillance pour transformer tes émotions en force et apaiser ton esprit.
+          Un condensé d'outils concrets et de bienveillance pour transformer tes émotions en force et apaiser ton
+          esprit.
         </p>
       </div>
 
@@ -1099,7 +1091,8 @@
         <!-- Visual 3D Book Presentation -->
         <div class="ebook-preview__visual animate-fade-right">
           <div class="ebook-preview__cover-wrap">
-            <img src="Asset/ebook-cover.webp" alt="E-book Reprogrammer son esprit — Latifa El Azhar" class="ebook-preview__cover-img" loading="lazy" width="280" height="395" />
+            <img src="Asset/ebook-cover.webp" alt="E-book Reprogrammer son esprit — Latifa El Azhar"
+              class="ebook-preview__cover-img" loading="lazy" width="280" height="395" />
             <div class="ebook-preview__tag">
               <span class="ebook-preview__tag-dot" aria-hidden="true"></span>
               <span data-i18n="preview.tag">Format PDF Téléchargeable</span>
@@ -1113,22 +1106,26 @@
 
             <div class="preview-card">
               <div class="preview-card__icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
                   <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
                   <polyline points="22 4 12 14.01 9 11.01"></polyline>
                 </svg>
               </div>
               <div class="preview-card__body">
-                <h3 class="preview-card__title" data-i18n="preview.b1.title">Comprendre les signaux cachés de ton corps</h3>
+                <h3 class="preview-card__title" data-i18n="preview.b1.title">Comprendre les signaux cachés de ton corps
+                </h3>
                 <p class="preview-card__text" data-i18n="preview.b1.text">
-                  Apprends à identifier les tensions physiques comme des messagères de tes émotions non exprimées et libère-les en douceur.
+                  Apprends à identifier les tensions physiques comme des messagères de tes émotions non exprimées et
+                  libère-les en douceur.
                 </p>
               </div>
             </div>
 
             <div class="preview-card">
               <div class="preview-card__icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
                   <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
                   <polyline points="22 4 12 14.01 9 11.01"></polyline>
                 </svg>
@@ -1136,37 +1133,44 @@
               <div class="preview-card__body">
                 <h3 class="preview-card__title" data-i18n="preview.b2.title">La méthode anti-stress en 5 minutes</h3>
                 <p class="preview-card__text" data-i18n="preview.b2.text">
-                  Des exercices de respiration consciente et d'ancrage pour calmer instantanément la surcharge mentale et l'anxiété.
+                  Des exercices de respiration consciente et d'ancrage pour calmer instantanément la surcharge mentale
+                  et l'anxiété.
                 </p>
               </div>
             </div>
 
             <div class="preview-card">
               <div class="preview-card__icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
                   <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
                   <polyline points="22 4 12 14.01 9 11.01"></polyline>
                 </svg>
               </div>
               <div class="preview-card__body">
-                <h3 class="preview-card__title" data-i18n="preview.b3.title">Reconnecter à ta féminité et à ta confiance</h3>
+                <h3 class="preview-card__title" data-i18n="preview.b3.title">Reconnecter à ta féminité et à ta confiance
+                </h3>
                 <p class="preview-card__text" data-i18n="preview.b3.text">
-                  Ose poser tes limites sans culpabilité, cultive ta sécurité intérieure et incarne pleinement la femme libre que tu es.
+                  Ose poser tes limites sans culpabilité, cultive ta sécurité intérieure et incarne pleinement la femme
+                  libre que tu es.
                 </p>
               </div>
             </div>
 
             <div class="preview-card">
               <div class="preview-card__icon" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
                   <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
                   <polyline points="22 4 12 14.01 9 11.01"></polyline>
                 </svg>
               </div>
               <div class="preview-card__body">
-                <h3 class="preview-card__title" data-i18n="preview.b4.title">La feuille de route pas à pas sur 8 semaines</h3>
+                <h3 class="preview-card__title" data-i18n="preview.b4.title">La feuille de route pas à pas sur 8
+                  semaines</h3>
                 <p class="preview-card__text" data-i18n="preview.b4.text">
-                  Un programme structuré pour ancrer des rituels pérennes, reprogrammer tes pensées et installer une sérénité durable.
+                  Un programme structuré pour ancrer des rituels pérennes, reprogrammer tes pensées et installer une
+                  sérénité durable.
                 </p>
               </div>
             </div>
@@ -1177,7 +1181,8 @@
             <a href="#form" class="btn btn--primary" data-i18n="preview.cta">
               Je veux recevoir mon E-book gratuit
             </a>
-            <span class="ebook-preview__action-hint" data-i18n="preview.hint">⚡ Téléchargement immédiat et sans engagement</span>
+            <span class="ebook-preview__action-hint" data-i18n="preview.hint">⚡ Téléchargement immédiat et sans
+              engagement</span>
           </div>
 
         </div>
@@ -1196,7 +1201,8 @@
 
       <div class="section-header animate-fade-up">
         <div class="form-badge-wrap">
-          <span class="section-eyebrow form-gift-badge" data-i18n="form.giftBadge">🎁 Offre de lancement • Téléchargement immédiat</span>
+          <span class="section-eyebrow form-gift-badge" data-i18n="form.giftBadge">🎁 Offre de lancement •
+            Téléchargement immédiat</span>
         </div>
         <h2 class="section-title" data-i18n="form.title">Reçois ton E-book gratuitement.</h2>
         <p class="section-subtitle" data-i18n="form.subtitle">
@@ -1252,7 +1258,8 @@
               data-i18n-placeholder="form.phonePlaceholder" placeholder="06 12 34 56 78" required />
           </div>
           <span class="form-error" id="err-phone" role="alert"></span>
-          <span class="form-hint" data-i18n="form.phoneHint">🔒 Ton numéro reste strictement privé. Aucun appel indésirable.</span>
+          <span class="form-hint" data-i18n="form.phoneHint">🔒 Ton numéro reste strictement privé. Aucun appel
+            indésirable.</span>
         </div>
 
         <!-- 3. Email -->
@@ -1355,15 +1362,25 @@
         <!-- Form guarantees -->
         <div class="form-guarantees">
           <div class="form-guarantee-pill">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
             <span data-i18n="form.reassurance.free">100% Gratuit</span>
           </div>
           <div class="form-guarantee-pill">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path></svg>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+            </svg>
             <span data-i18n="form.reassurance.instant">Téléchargement Immédiat</span>
           </div>
           <div class="form-guarantee-pill">
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
             <span data-i18n="form.reassurance.privacy">Zéro Spam</span>
           </div>
         </div>
@@ -1394,14 +1411,15 @@
 
         <!-- E-book preview -->
         <div class="success-ebook">
-          <img src="Asset/ebook-cover.webp" alt="Couverture E-book Reprogrammer son esprit — Taj Al-Unutha" class="success-ebook__img"
-            loading="lazy" width="180" height="255" />
+          <img src="Asset/ebook-cover.webp" alt="Couverture E-book Reprogrammer son esprit — Taj Al-Unutha"
+            class="success-ebook__img" loading="lazy" width="180" height="255" />
         </div>
 
         <!-- Download button — URL injected by script.js AFTER successful submission -->
         <a href="#" class="btn btn--download-ebook" id="downloadBtn"
           download="Reprogrammer son esprit _ voyage interieur E-book.pdf">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
             <polyline points="7 10 12 15 17 10"></polyline>
             <line x1="12" y1="15" x2="12" y2="3"></line>
@@ -1489,8 +1507,9 @@
 
       <div class="footer__social" role="list">
         <!-- Instagram -->
-        <a href="https://instagram.com/latifa.el.azhar" class="footer__social-link footer__instagram-link" id="footerInstagram" target="_blank"
-          rel="noopener noreferrer" role="listitem" aria-label="Instagram Taj Al-Unutha">
+        <a href="https://instagram.com/latifa.el.azhar" class="footer__social-link footer__instagram-link"
+          id="footerInstagram" target="_blank" rel="noopener noreferrer" role="listitem"
+          aria-label="Instagram Taj Al-Unutha">
           <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"
             aria-hidden="true">
             <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.5" />
@@ -1578,7 +1597,8 @@
   <!-- Floating Sticky CTA for Mobile -->
   <aside class="sticky-mobile-cta" id="stickyMobileCta" aria-label="Accès rapide à l'E-book">
     <div class="sticky-mobile-cta__inner">
-      <img src="Asset/ebook-cover.webp" alt="E-book" class="sticky-mobile-cta__thumb" width="34" height="48" loading="lazy" />
+      <img src="Asset/ebook-cover.webp" alt="E-book" class="sticky-mobile-cta__thumb" width="34" height="48"
+        loading="lazy" />
       <div class="sticky-mobile-cta__info">
         <span class="sticky-mobile-cta__tag" data-i18n="sticky.tag">Guide offert</span>
         <span class="sticky-mobile-cta__title" data-i18n="sticky.title">Reprogrammer son esprit</span>
