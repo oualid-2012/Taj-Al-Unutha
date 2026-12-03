@@ -58,6 +58,17 @@ const CONFIG = {
    * Example: 'https://www.instagram.com/tajalunutha'
    */
   instagramUrl: 'https://instagram.com/latifa.el.azhar',
+
+  /**
+   * Section D (About) — YouTube Trailer configuration.
+   * Plays only the excerpt [startSeconds -> endSeconds], then prompts
+   * visitors to continue watching the full video on YouTube from endSeconds.
+   */
+  aboutTrailer: {
+    videoId: 'TEHthuB6u3c',
+    startSeconds: 28,
+    endSeconds: 59,
+  },
 };
 
 
@@ -193,6 +204,14 @@ const translations = {
     'about.bio2':           'Ce projet est né d\'une conviction profonde : chaque femme porte en elle une sagesse et une beauté uniques. Il suffit parfois d\'un guide pour commencer à les révéler.',
     'about.cta':            'Découvrir l\'E-book',
     'about.photoPlaceholder': 'Photo de Latifa',
+    'about.video.badge':          'Extrait vidéo • 30 sec',
+    'about.video.duration':       'Vidéo complète : 13 min',
+    'about.video.playPrompt':     'Regarder l\'extrait',
+    'about.video.endTitle':       'Envie de découvrir la suite\u00a0?',
+    'about.video.endSubtitle':    'Continue la vidéo complète (13 min) sur YouTube directement à partir de 0:59.',
+    'about.video.continueYoutube': 'Continuer sur YouTube',
+    'about.video.replay':         'Revoir l\'extrait',
+    'about.video.watchFull':      'Voir la vidéo complète sur YouTube',
 
     // Testimonials
     'testimonials.eyebrow':          'Témoignages & Partages',
@@ -426,6 +445,14 @@ const translations = {
     'about.bio2':           'وُلد هذا المشروع من قناعة عميقة: كل امرأة تحمل بداخلها حكمةً وجمالًا فريدَين. أحيانًا يكفي دليل بسيط للبدء في الكشف عنهما.',
     'about.cta':            'اكتشفي الكتاب الإلكتروني',
     'about.photoPlaceholder': 'صورة لطيفة',
+    'about.video.badge':          'مقطع تشويقي • 30 ثانية',
+    'about.video.duration':       'الفيديو الكامل: 13 دقيقة',
+    'about.video.playPrompt':     'مشاهدة المقطع',
+    'about.video.endTitle':       'هل تودّين مشاهدة التكملة؟',
+    'about.video.endSubtitle':    'تابعي مشاهدة الفيديو الكامل (13 دقيقة) على يوتيوب مباشرة من الدقيقة 0:59.',
+    'about.video.continueYoutube': 'المتابعة على يوتيوب',
+    'about.video.replay':         'إعادة المقطع',
+    'about.video.watchFull':      'مشاهدة الفيديو الكامل على يوتيوب',
 
     // Testimonials
     'testimonials.eyebrow':          'شهادات وتجارب',
@@ -659,6 +686,14 @@ const translations = {
     'about.bio2':           'This project was born from a deep conviction: every woman carries within her a unique wisdom and beauty. Sometimes a guide is all it takes to begin revealing them.',
     'about.cta':            'Discover the E-book',
     'about.photoPlaceholder': 'Photo of Latifa',
+    'about.video.badge':          'Video Preview • 30 sec',
+    'about.video.duration':       'Full video: 13 min',
+    'about.video.playPrompt':     'Watch preview',
+    'about.video.endTitle':       'Want to watch the rest?',
+    'about.video.endSubtitle':    'Continue watching the full 13-minute video on YouTube right from 0:59.',
+    'about.video.continueYoutube': 'Continue on YouTube',
+    'about.video.replay':         'Replay preview',
+    'about.video.watchFull':      'Watch full video on YouTube',
 
     // Testimonials
     'testimonials.eyebrow':          'Testimonials & Experiences',
@@ -1843,6 +1878,274 @@ function initStickyMobileCta() {
 }
 
 
+function initAboutVideoTrailer() {
+  const cfg = CONFIG.aboutTrailer;
+  if (!cfg || !cfg.videoId) return;
+
+  const poster      = document.getElementById('aboutTrailerPoster');
+  const posterImg   = document.getElementById('aboutTrailerPosterImg');
+  const playBtn     = document.getElementById('aboutTrailerPlayBtn');
+  const shield      = document.getElementById('aboutTrailerShield');
+  const gate        = document.getElementById('aboutTrailerGate');
+  const replayBtn   = document.getElementById('aboutTrailerReplayBtn');
+  const controls    = document.getElementById('aboutTrailerControls');
+  const toggleBtn   = document.getElementById('aboutTrailerToggleBtn');
+  const muteBtn     = document.getElementById('aboutTrailerMuteBtn');
+  const progressEl  = document.getElementById('aboutTrailerProgressFill');
+  const timeEl      = document.getElementById('aboutTrailerTime');
+  const ytCta       = document.getElementById('aboutTrailerYoutubeCta');
+  const footerLink  = document.getElementById('aboutTrailerFooterLink');
+  const mountEl     = document.getElementById('aboutYtPlayer');
+
+  if (!poster || !mountEl) return;
+
+  const startSec = Number(cfg.startSeconds) || 0;
+  const endSec   = Number(cfg.endSeconds) || 60;
+  const clipDuration = Math.max(1, endSec - startSec);
+  const continueUrl  = `https://www.youtube.com/watch?v=${cfg.videoId}&t=${endSec}s`;
+
+  if (ytCta) ytCta.href = continueUrl;
+  if (footerLink) footerLink.href = continueUrl;
+
+  function formatSec(sec) {
+    const s = Math.max(0, Math.floor(sec));
+    const mins = Math.floor(s / 60);
+    const rem  = s % 60;
+    return `${mins}:${rem < 10 ? '0' : ''}${rem}`;
+  }
+
+  if (timeEl) {
+    timeEl.textContent = `0:00 / ${formatSec(clipDuration)}`;
+  }
+
+  // Upgrade/fallback YouTube thumbnail if maxresdefault returns the 120px gray placeholder
+  if (posterImg) {
+    const checkThumb = () => {
+      if (posterImg.complete && posterImg.naturalWidth > 0 && posterImg.naturalWidth <= 120) {
+        posterImg.src = `https://i.ytimg.com/vi/${cfg.videoId}/hqdefault.jpg`;
+      }
+    };
+    posterImg.addEventListener('load', checkThumb);
+    checkThumb();
+  }
+
+  let player = null;
+  let playerReady = false;
+  let pendingPlay = false;
+  let monitorTimer = null;
+  let ended = false;
+
+  function setPlayPauseIcons(isPlaying) {
+    if (!toggleBtn) return;
+    const iconPause = toggleBtn.querySelector('.icon-pause');
+    const iconPlay  = toggleBtn.querySelector('.icon-play');
+    if (iconPause) iconPause.hidden = !isPlaying;
+    if (iconPlay)  iconPlay.hidden  = isPlaying;
+  }
+
+  function setMuteIcons(isMuted) {
+    if (!muteBtn) return;
+    const iconVol   = muteBtn.querySelector('.icon-vol');
+    const iconMuted = muteBtn.querySelector('.icon-muted');
+    if (iconVol)   iconVol.hidden   = isMuted;
+    if (iconMuted) iconMuted.hidden = !isMuted;
+  }
+
+  function stopMonitor() {
+    if (monitorTimer) {
+      clearInterval(monitorTimer);
+      monitorTimer = null;
+    }
+  }
+
+  function showEndGate() {
+    if (ended) return;
+    ended = true;
+    stopMonitor();
+    try {
+      if (player && typeof player.pauseVideo === 'function') {
+        player.pauseVideo();
+      }
+    } catch (_) { /* ignore */ }
+
+    if (progressEl) progressEl.style.width = '100%';
+    if (timeEl) timeEl.textContent = `${formatSec(clipDuration)} / ${formatSec(clipDuration)}`;
+    if (shield) shield.hidden = true;
+    if (controls) controls.hidden = true;
+    if (gate) gate.hidden = false;
+    setPlayPauseIcons(false);
+  }
+
+  function startMonitor() {
+    stopMonitor();
+    monitorTimer = setInterval(() => {
+      if (!player || !playerReady || ended) return;
+      let current = 0;
+      try {
+        current = player.getCurrentTime();
+      } catch (_) {
+        return;
+      }
+
+      if (current < startSec - 0.5) {
+        player.seekTo(startSec, true);
+        return;
+      }
+
+      const elapsed = Math.min(clipDuration, Math.max(0, current - startSec));
+      const pct = Math.min(100, (elapsed / clipDuration) * 100);
+      if (progressEl) progressEl.style.width = `${pct}%`;
+      if (timeEl) timeEl.textContent = `${formatSec(elapsed)} / ${formatSec(clipDuration)}`;
+
+      // Stop slightly before endSec so YouTube's related-videos end screen never appears
+      if (current >= endSec - 0.15) {
+        showEndGate();
+      }
+    }, 150);
+  }
+
+  function startTrailerPlayback() {
+    ended = false;
+    poster.classList.add('is-hidden');
+    if (gate) gate.hidden = true;
+    if (shield) shield.hidden = false;
+    if (controls) controls.hidden = false;
+    if (progressEl) progressEl.style.width = '0%';
+    if (timeEl) timeEl.textContent = `0:00 / ${formatSec(clipDuration)}`;
+
+    if (player && playerReady) {
+      if (player.getPlayerState && player.getPlayerState() === window.YT.PlayerState.ENDED) {
+        player.loadVideoById({
+          videoId: cfg.videoId,
+          startSeconds: startSec,
+          endSeconds: endSec,
+        });
+      } else {
+        player.seekTo(startSec, true);
+        player.playVideo();
+      }
+      startMonitor();
+      return;
+    }
+
+    pendingPlay = true;
+    if (window.YT && window.YT.Player) {
+      createPlayer();
+    } else {
+      loadYouTubeApi();
+    }
+  }
+
+  function createPlayer() {
+    if (player || !window.YT || !window.YT.Player) return;
+
+    const playerVars = {
+      autoplay: 1,
+      start: startSec,
+      end: endSec,
+      controls: 0,
+      disablekb: 1,
+      fs: 0,
+      iv_load_policy: 3,
+      modestbranding: 1,
+      rel: 0,
+      playsinline: 1,
+    };
+
+    if (window.location.protocol && window.location.protocol.startsWith('http')) {
+      playerVars.origin = window.location.origin;
+    }
+
+    player = new window.YT.Player('aboutYtPlayer', {
+      videoId: cfg.videoId,
+      playerVars,
+      events: {
+        onReady: (event) => {
+          playerReady = true;
+          setMuteIcons(event.target.isMuted());
+          if (pendingPlay) {
+            pendingPlay = false;
+            event.target.seekTo(startSec, true);
+            event.target.playVideo();
+            startMonitor();
+          }
+        },
+        onStateChange: (event) => {
+          const YTState = window.YT.PlayerState;
+          if (event.data === YTState.PLAYING) {
+            if (ended) {
+              event.target.pauseVideo();
+              return;
+            }
+            setPlayPauseIcons(true);
+            startMonitor();
+          } else if (event.data === YTState.PAUSED) {
+            setPlayPauseIcons(false);
+          } else if (event.data === YTState.ENDED) {
+            showEndGate();
+          }
+        },
+      },
+    });
+  }
+
+  let ytApiRequested = false;
+  function loadYouTubeApi() {
+    if (ytApiRequested || document.querySelector('script[src*="youtube.com/iframe_api"]')) {
+      return;
+    }
+    ytApiRequested = true;
+    const prevReady = window.onYouTubeIframeAPIReady;
+    window.onYouTubeIframeAPIReady = () => {
+      if (typeof prevReady === 'function') prevReady();
+      if (pendingPlay) createPlayer();
+    };
+    const tag = document.createElement('script');
+    tag.src = 'https://www.youtube.com/iframe_api';
+    tag.async = true;
+    document.head.appendChild(tag);
+  }
+
+  // Preload the tiny YouTube IFrame API script so the first click starts immediately
+  loadYouTubeApi();
+
+  function togglePlayPause() {
+    if (!player || !playerReady || ended) return;
+    const state = player.getPlayerState();
+    if (state === window.YT.PlayerState.PLAYING) {
+      player.pauseVideo();
+    } else {
+      player.playVideo();
+    }
+  }
+
+  poster.addEventListener('click', startTrailerPlayback);
+  if (playBtn) {
+    playBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      startTrailerPlayback();
+    });
+  }
+  if (shield) shield.addEventListener('click', togglePlayPause);
+  if (toggleBtn) toggleBtn.addEventListener('click', togglePlayPause);
+  if (muteBtn) {
+    muteBtn.addEventListener('click', () => {
+      if (!player || !playerReady) return;
+      if (player.isMuted()) {
+        player.unMute();
+        setMuteIcons(false);
+      } else {
+        player.mute();
+        setMuteIcons(true);
+      }
+    });
+  }
+  if (replayBtn) {
+    replayBtn.addEventListener('click', startTrailerPlayback);
+  }
+}
+
+
 /* ================================================================
    12. INIT — Bootstrap everything when the DOM is ready
    ================================================================ */
@@ -1877,6 +2180,9 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 7c. Floating sticky CTA for mobile
   initStickyMobileCta();
+
+  // 7d. Section D (About) — YouTube 0:28-0:59 Trailer Player
+  initAboutVideoTrailer();
 
   // 8. Active nav links on scroll (optional enhancement)
   const sections = document.querySelectorAll('section[id]');
